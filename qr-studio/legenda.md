@@ -8,7 +8,7 @@ Cola um link e escolhe a cara dele: cores, formato dos módulos, o seu logo no m
 
 Gratuito, sem conta e sem mandar nada para servidor nenhum: grbrands.com.br/qrcode
 
-A ideia foi do Viktor Kav, do canal ViktorKav (@VKav). Desde 2020 ele explica tecnologia com contexto no YouTube: IA, modelos que rodam no próprio computador, hardware e jogos. Em volta do canal ele faz ferramentas de código aberto, como o gerador de QR Code que inspirou este aqui. Obrigado pela ideia, Viktor!
+A ideia foi do Viktor Kav (@VKav), que explica tecnologia com contexto no YouTube desde 2020: IA, modelos que rodam no próprio computador, hardware e jogos. Em volta do canal ele faz ferramentas de código aberto, como o gerador de QR Code que inspirou este aqui. Obrigado pela ideia, Viktor!
 
 O texto completo, explicando como um QR Code funciona, está na Coluna: grbrands.com.br/coluna/qr-studio
 
@@ -20,6 +20,6 @@ Paste a link and choose its look: colors, module shape, your logo in the middle 
 
 Free, no account and nothing sent to any server: grbrands.com.br/qrcode
 
-The idea came from Viktor Kav, from the ViktorKav channel (@VKav). Since 2020 he has been explaining technology with context on YouTube: AI, models that run on your own computer, hardware and games. Around the channel he builds open-source tools, like the QR code generator that inspired this one. Thanks for the idea, Viktor!
+The idea came from Viktor Kav (@VKav), who has been explaining technology with context on YouTube since 2020: AI, models that run on your own computer, hardware and games. Around the channel he builds open-source tools, like the QR code generator that inspired this one. Thanks for the idea, Viktor!
 
 The full post, explaining how a QR code works, is on the Coluna: grbrands.com.br/coluna/en/qr-studio
